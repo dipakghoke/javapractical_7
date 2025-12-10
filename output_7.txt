@@ -1,0 +1,21 @@
+________________________Progarm 1 - InterfaceDemo.java _____________________________
+
+Car starts with a key.
+Bike starts with self start button.
+
+
+________________________Progarm 2 - BindingDemo.java  _____________________________
+
+Final method of parent.
+Static method of parent.
+Show in child class.    
+
+________________________ Progarm 3 - BlockinitializerDemo.java ______________________
+
+--- Creating Object 1 ---
+Static Block Executed: Static Value = 100
+Instance Block Executed: Instance Value = 50
+Constructor Executed: Instance Value = 80   
+--- Creating Object 2 ---
+Instance Block Executed: Instance Value = 50
+Constructor Executed: Instance Value = 80
